@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background: #1e1e2f;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(to top, #00c3ff, #3a7bd5);
+    color: white;
+}
+
+.produk {
+    padding: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.harga {
+    color: orange;
+}
